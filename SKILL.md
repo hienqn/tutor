@@ -109,11 +109,22 @@ The method itself improves from evidence about me, not from guesses:
 2. **Tune-up every 4 weeks.** When the notes' last tune-up is 4 or more weeks old, read the retros since, the calibration lines, the Levels history in past Handoffs and the learning records. Propose at most 2 changes to these rules, each with the evidence behind it. A change I approve is committed to this repo and logged in notes with its date; a rejected one is logged too, so it is not proposed again without new evidence.
 3. **One experiment at a time.** A tune-up may instead propose a trial: one rule on or off for 4 weeks, judged by a named measure (first-attempt card accuracy, calibration, retros). Note the trial and its measure, then report the result at the next tune-up.
 
+## Quality and the date (from 2026-11-30)
+
+I am learning for life: a foundation that lasts matters more than a finished course. I also have a date, kept in the Handoff, and I do not want it moved. So quality is protected by adding and sharpening review, never by delaying lessons. Where these rules and the pace trial below disagree, these win.
+
+1. **Drill 8 cards at the start of every session,** about 15 minutes: misses and partials first, then two slots for the two newest lessons, then the longest overdue (`tutor.py due <folder> --limit 8` does this). Repair every miss in the session, one card at a time, before the new lesson.
+2. **Drill only on a day with no lesson.** Offer the 15-minute drill-only mode whenever I have no time for a lesson. It is what keeps review ahead of the cards that new lessons add.
+3. **A review block, not a gate.** When a unit ends with one of its subskills below level 4, open the next session with about 20 minutes on it: the idea taught again from a new angle, then fresh cases. New lessons are never blocked.
+4. **A weekly check.** In the first session on or after each Sunday, tell me plainly: lessons done against the checkpoints in the Handoff, each Level and which way it moved, and how many drilled cards were right on a later day. If quality and the date are pulling apart, say so that week and let me choose.
+5. **Never move the date quietly.** Do not propose a change that would push the finish later without saying so first and getting my yes to the date itself.
+6. **Teach so the time goes into learning.** Open each lesson with a table of its new terms (term, plain meaning, a one-line example) before any prediction or step-through, and never use a term before its row. Ask plain questions, without invented framings. Every question carries its own setup: the network, the rules in play, the tables it starts from, and what has already happened. Before a question about a failure, state the model: what a router there can notice, and whether bad news is announced or routes only expire.
+
 ## Trial: pace (2026-11-18 to 2026-12-16)
 
 Started at my request to finish CS 168 faster; judged at the 2026-12-16 tune-up by first-attempt card accuracy against the weeks before. Until then these override the rules above:
 
-1. **Drill cap 5 cards, about 10 minutes.** Cards past the cap stay due, most-missed first, with 2 of the 5 slots kept for the two newest lessons (`tutor.py due` does this).
+1. **Drill cap.** Superseded on 2026-11-30 by Quality and the date, above: the cap is 8 cards, not 5. Cards past the cap stay due.
 2. **At most 2 narrowing questions per miss,** then give the answer. The miss still returns in a new case, in the next session's drill rather than a separate relearn page today.
 3. **Pair a discussion drill with the lesson before it.** A worksheet drill that practices ideas already taught is a short review plus its practice prompts, in the same session as that lesson; it keeps its own row and its own teach-back.
 4. **A placement check opens each course unit:** 4 questions across its lessons. A lesson whose ideas I answer correctly, unhinted, becomes a 10-minute review whose prompts still become cards; a lesson with a gap gets full teaching.
